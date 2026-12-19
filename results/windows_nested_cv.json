@@ -1,0 +1,74 @@
+{
+  "dataset_sha256": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8",
+  "seed": 42,
+  "n": 181,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "folds": [
+    {
+      "fold": 1,
+      "train_n": 144,
+      "assessment_n": 37,
+      "winner": "logistic_pca95",
+      "parameters": {
+        "model__C": 0.1
+      },
+      "inner_auc": 0.8747086247086248,
+      "outer_auc": 0.9088235294117647
+    },
+    {
+      "fold": 2,
+      "train_n": 145,
+      "assessment_n": 36,
+      "winner": "logistic_select50",
+      "parameters": {
+        "model__C": 0.1
+      },
+      "inner_auc": 0.8877881377881378,
+      "outer_auc": 0.8668730650154799
+    },
+    {
+      "fold": 3,
+      "train_n": 145,
+      "assessment_n": 36,
+      "winner": "logistic",
+      "parameters": {
+        "model__C": 0.1
+      },
+      "inner_auc": 0.8647586980920314,
+      "outer_auc": 0.9009287925696595
+    },
+    {
+      "fold": 4,
+      "train_n": 145,
+      "assessment_n": 36,
+      "winner": "logistic",
+      "parameters": {
+        "model__C": 0.1
+      },
+      "inner_auc": 0.8712121212121211,
+      "outer_auc": 0.86875
+    },
+    {
+      "fold": 5,
+      "train_n": 145,
+      "assessment_n": 36,
+      "winner": "random_forest",
+      "parameters": {
+        "model__max_depth": 3,
+        "model__min_samples_leaf": 2
+      },
+      "inner_auc": 0.889581433059694,
+      "outer_auc": 0.8500000000000001
+    }
+  ],
+  "winner_counts": {
+    "logistic_pca95": 1,
+    "logistic_select50": 1,
+    "logistic": 2,
+    "random_forest": 1
+  },
+  "mean_outer_auc": 0.8790750773993808,
+  "sd_outer_auc": 0.022196448901465438,
+  "note": "Training-partition-only supplementary analysis; not used to change frozen test choices."
+}
